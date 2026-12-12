@@ -3703,7 +3703,6 @@
 - [nolanlawson/slow-deps](https://github.com/nolanlawson/slow-deps) - 🐌 Measure which dependencies in a project are slowest to npm install (UNMAINTAINED)
 - [webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) - ❤️ Streaming torrent app for Mac, Windows, and Linux
 - [dataarts/dat.gui](https://github.com/dataarts/dat.gui) - Lightweight controller library for JavaScript.
-- [nbubna/store](https://github.com/nbubna/store) - A better way to use localStorage and sessionStorage
 - [brookhong/Surfingkeys](https://github.com/brookhong/Surfingkeys) - Map your keys for web surfing, expand your browser with javascript and keyboard.
 - [mthuret/storybook-addon-specifications](https://github.com/mthuret/storybook-addon-specifications) - :book: Write tests next to your stories and display their results inside storybook interface
 - [SplittyDev/evee.js](https://github.com/SplittyDev/evee.js) - The lightweight es6 event library.
@@ -7977,6 +7976,7 @@
 - [hustcc/timeago.js](https://github.com/hustcc/timeago.js) - :clock8: :hourglass: timeago.js is a tiny(2.0 kb) library used to format date with `*** time ago` statement.
 - [apollographql/apollo-client](https://github.com/apollographql/apollo-client) - The industry-leading GraphQL client for TypeScript, JavaScript, React, Vue, Angular, and more. Apollo Client delivers powerful caching, intuitive APIs, and comprehensive developer tools to accelerate 
 - [react-icons/react-icons](https://github.com/react-icons/react-icons) - svg react icons of popular icon packs
+- [nbubna/store](https://github.com/nbubna/store) - A better way to use localStorage and sessionStorage
 - [recharts/recharts](https://github.com/recharts/recharts) - Redefined chart library built with React and D3
 - [gamestdio/three-text2d](https://github.com/gamestdio/three-text2d) - Render texture from canvas into THREE's Mesh or Sprite.
 - [wireapp/wire-webapp](https://github.com/wireapp/wire-webapp) - Wire for Web
